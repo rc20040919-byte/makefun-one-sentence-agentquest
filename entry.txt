@@ -1,0 +1,1 @@
+Let two badge holders pair up as check-in buddies so both earn a shared Duo Streak badge only when both check in on the same day, and one missed day breaks the pair's streak.
